@@ -1,0 +1,45 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Data & model artifacts (large files)
+data/raw/
+data/interim/
+data/processed/
+models/*.pkl
+models/*.pt
+
+# Pytest
+.pytest_cache/
+*.cover
+.coverage
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Reports
+reports/*.png
+reports/*.html
